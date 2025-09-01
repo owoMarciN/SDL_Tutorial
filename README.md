@@ -4,4 +4,4 @@ SDL3, C++ Game Project of a Tower Defense Game
 ## Installation
 
 ## RoadMap
-- [] Works
+-  :ballot_box_with_check: :ballot_box_with_check:
